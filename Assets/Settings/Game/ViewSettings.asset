@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78f63452100b049108219ab2ce5b1f2c, type: 3}
+  m_Name: ViewSettings
+  m_EditorClassIdentifier: Game.Runtime::Game.Boards.Runtime.ViewSettings
+  <CellSize>k__BackingField: 1
+  <TileScale>k__BackingField: 0.86
+  <SwapSeconds>k__BackingField: 0.14
+  <ClearSeconds>k__BackingField: 0.16
+  <FallSecondsPerCell>k__BackingField: 0.055
+  <MinFallSeconds>k__BackingField: 0.12
+  <SpawnStagger>k__BackingField: 0.03
+  <PopSeconds>k__BackingField: 0.18
+  <ShuffleSeconds>k__BackingField: 0.35
+  <AiThinkSeconds>k__BackingField: 0.25
+  <SwipeThresholdCells>k__BackingField: 0.35
+  <BoardMarginCells>k__BackingField: 0.6
+  <HudMarginCells>k__BackingField: 2.2
+  <CellTint>k__BackingField: {r: 1, g: 1, b: 1, a: 0.62}
+  <Background>k__BackingField: {r: 0.82, g: 0.93, b: 0.98, a: 1}

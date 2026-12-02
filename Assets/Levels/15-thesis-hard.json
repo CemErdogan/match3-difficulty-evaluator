@@ -1,0 +1,13 @@
+{
+  "id": "thesis-hard",
+  "displayName": "Thesis 2023 \u00b7 Hard",
+  "designerLabel": 2,
+  "width": 20,
+  "height": 10,
+  "colorCount": 6,
+  "moveLimit": 30,
+  "goalType": 0,
+  "targetScore": 20000,
+  "collectTargets": [],
+  "mask": []
+}

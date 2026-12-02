@@ -1,0 +1,23 @@
+{
+  "id": "crossroads",
+  "displayName": "Crossroads",
+  "designerLabel": 1,
+  "width": 9,
+  "height": 9,
+  "colorCount": 5,
+  "moveLimit": 15,
+  "goalType": 0,
+  "targetScore": 14000,
+  "collectTargets": [],
+  "mask": [
+    "##.....##",
+    "##.....##",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    "##.....##",
+    "##.....##"
+  ]
+}

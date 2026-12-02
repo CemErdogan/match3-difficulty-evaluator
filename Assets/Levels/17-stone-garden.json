@@ -1,0 +1,23 @@
+{
+  "id": "stone-garden",
+  "displayName": "Stone Garden",
+  "designerLabel": 2,
+  "width": 9,
+  "height": 9,
+  "colorCount": 6,
+  "moveLimit": 18,
+  "goalType": 0,
+  "targetScore": 12000,
+  "collectTargets": [],
+  "mask": [
+    ".........",
+    ".X.X.X.X.",
+    ".........",
+    "X.X...X.X",
+    "....#....",
+    "X.X...X.X",
+    ".........",
+    ".X.X.X.X.",
+    "........."
+  ]
+}

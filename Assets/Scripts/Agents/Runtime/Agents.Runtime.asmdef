@@ -1,0 +1,19 @@
+{
+    "name": "Agents.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "Match3.Runtime",
+        "Project.Runtime",
+        "Unity.ML-Agents",
+        "Unity.InferenceEngine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

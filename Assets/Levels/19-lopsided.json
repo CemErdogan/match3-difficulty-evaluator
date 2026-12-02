@@ -1,0 +1,19 @@
+{
+  "id": "lopsided",
+  "displayName": "Lopsided",
+  "designerLabel": 1,
+  "width": 8,
+  "height": 8,
+  "colorCount": 6,
+  "moveLimit": 18,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 0,
+      "count": 20
+    }
+  ],
+  "mask": [],
+  "spawnWeights": [1, 3, 3, 3, 3, 3]
+}

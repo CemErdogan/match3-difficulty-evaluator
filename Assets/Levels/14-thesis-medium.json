@@ -1,0 +1,13 @@
+{
+  "id": "thesis-medium",
+  "displayName": "Thesis 2023 \u00b7 Medium",
+  "designerLabel": 1,
+  "width": 13,
+  "height": 7,
+  "colorCount": 5,
+  "moveLimit": 12,
+  "goalType": 0,
+  "targetScore": 5000,
+  "collectTargets": [],
+  "mask": []
+}

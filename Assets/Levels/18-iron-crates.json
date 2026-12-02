@@ -1,0 +1,27 @@
+{
+  "id": "iron-crates",
+  "displayName": "Iron Crates",
+  "designerLabel": 0,
+  "width": 8,
+  "height": 8,
+  "colorCount": 5,
+  "moveLimit": 20,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 1,
+      "count": 28
+    }
+  ],
+  "mask": [
+    "........",
+    "........",
+    "..YZZY..",
+    "..Y..Y..",
+    "..Y..Y..",
+    "..YZZY..",
+    "........",
+    "........"
+  ]
+}

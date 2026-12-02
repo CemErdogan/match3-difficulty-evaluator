@@ -1,0 +1,22 @@
+{
+  "id": "ring",
+  "displayName": "Ring",
+  "designerLabel": 0,
+  "width": 8,
+  "height": 8,
+  "colorCount": 4,
+  "moveLimit": 12,
+  "goalType": 0,
+  "targetScore": 9000,
+  "collectTargets": [],
+  "mask": [
+    "........",
+    "........",
+    "........",
+    "...##...",
+    "...##...",
+    "........",
+    "........",
+    "........"
+  ]
+}

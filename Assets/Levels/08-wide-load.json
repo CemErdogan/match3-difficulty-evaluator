@@ -1,0 +1,13 @@
+{
+  "id": "wide-load",
+  "displayName": "Wide Load",
+  "designerLabel": 1,
+  "width": 12,
+  "height": 7,
+  "colorCount": 6,
+  "moveLimit": 20,
+  "goalType": 0,
+  "targetScore": 15000,
+  "collectTargets": [],
+  "mask": []
+}

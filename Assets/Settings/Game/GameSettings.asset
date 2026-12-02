@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b5beb509b56c4beab692e63085893b8, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: Project.Runtime::Project.Settings.Runtime.GameSettings
+  <Scoring>k__BackingField:
+    pointsPerTile: 100
+    pointsPerSpecialCreated: 200
+  <Procedural>k__BackingField:
+    minWidth: 5
+    maxWidth: 14
+    maxWideWidth: 20
+    wideChance: 0.1
+    minHeight: 5
+    maxHeight: 10
+    minColors: 4
+    maxColors: 6
+    minMoves: 8
+    maxMoves: 30
+    collectChance: 0.5
+    maxCollectTargets: 3
+    holeChance: 0.35
+    maxHoleFraction: 0.15
+    minPointsPerMove: 450
+    maxPointsPerMove: 2000
+    minTilesPerMove: 0.8
+    maxTilesPerMove: 3.6
+    referenceCells: 64
+  <Rewards>k__BackingField:
+    progressWeight: 1
+    winReward: 1
+    movesLeftBonus: 0.5

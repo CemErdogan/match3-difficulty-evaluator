@@ -1,0 +1,26 @@
+{
+  "id": "triple-order",
+  "displayName": "Triple Order",
+  "designerLabel": 2,
+  "width": 8,
+  "height": 8,
+  "colorCount": 6,
+  "moveLimit": 20,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 0,
+      "count": 18
+    },
+    {
+      "color": 2,
+      "count": 18
+    },
+    {
+      "color": 5,
+      "count": 18
+    }
+  ],
+  "mask": []
+}

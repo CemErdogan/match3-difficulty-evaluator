@@ -1,0 +1,18 @@
+{
+  "id": "berry-basket",
+  "displayName": "Berry Basket",
+  "designerLabel": 0,
+  "width": 8,
+  "height": 8,
+  "colorCount": 5,
+  "moveLimit": 18,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 0,
+      "count": 20
+    }
+  ],
+  "mask": []
+}

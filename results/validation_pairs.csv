@@ -1,0 +1,5 @@
+agent,baseline,difference,ci_low,ci_high
+ppo,greedy,0.01,-0.00583333,0.0266667
+ppo,simulatedswap,0.00583333,-0.005,0.0166667
+lookahead,greedy,0.105,0.0675,0.144167
+greedy,random,0.4,0.318333,0.481667

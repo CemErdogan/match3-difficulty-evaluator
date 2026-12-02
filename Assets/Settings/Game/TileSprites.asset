@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c6a15cfa14b746c48646825a8c2643f, type: 3}
+  m_Name: TileSprites
+  m_EditorClassIdentifier: Game.Runtime::Game.Boards.Runtime.TileSprites
+  <Colors>k__BackingField:
+  - {fileID: 21300000, guid: 3117f6cdea4f74aabb9860a5c8f92f95, type: 3}
+  - {fileID: 21300000, guid: 4ea2cb8484270428c94041e207bd0d46, type: 3}
+  - {fileID: 21300000, guid: 5a59e06a6aa1547ffb0cabd6bf4b47da, type: 3}
+  - {fileID: 21300000, guid: 89e68b4325d374766ad7f20e8ab9b85c, type: 3}
+  - {fileID: 21300000, guid: 47dcbb4785b91494e9a68c5480cddab6, type: 3}
+  - {fileID: 21300000, guid: 8f97db610f38e42fe8e1fed270317995, type: 3}
+  <RocketHorizontal>k__BackingField: {fileID: 21300000, guid: a0d8b435af6774aceb1c20272b0a0600, type: 3}
+  <RocketVertical>k__BackingField: {fileID: 21300000, guid: c39c041a800814ee9845e656dc0f89dd, type: 3}
+  <Bomb>k__BackingField: {fileID: 21300000, guid: 2f082d40a1bbf4454be21d34334a99f0, type: 3}
+  <Disco>k__BackingField: {fileID: 21300000, guid: dce088008bd2f4b8189df66fcf528efa, type: 3}
+  <Blockers>k__BackingField:
+  - {fileID: 21300000, guid: 66816886a91054e1180070fa88e6447b, type: 3}
+  - {fileID: 21300000, guid: f718f91e517304c4fa24c3531ad27e73, type: 3}
+  - {fileID: 21300000, guid: 8018357a1339248169395f158b90ef90, type: 3}
+  <Cell>k__BackingField: {fileID: 21300000, guid: a6e31e37ef2054ad4bff555d04a95ef9, type: 3}
+  <Backdrop>k__BackingField: {fileID: 21300000, guid: 969001a842de34cd1bf71f098205f7b5, type: 3}

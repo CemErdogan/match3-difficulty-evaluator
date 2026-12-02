@@ -1,0 +1,22 @@
+{
+  "id": "two-orders",
+  "displayName": "Two Orders",
+  "designerLabel": 1,
+  "width": 8,
+  "height": 8,
+  "colorCount": 5,
+  "moveLimit": 18,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 1,
+      "count": 22
+    },
+    {
+      "color": 3,
+      "count": 22
+    }
+  ],
+  "mask": []
+}

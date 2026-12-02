@@ -1,0 +1,18 @@
+{
+  "id": "scarcity",
+  "displayName": "Scarcity",
+  "designerLabel": 2,
+  "width": 8,
+  "height": 8,
+  "colorCount": 6,
+  "moveLimit": 15,
+  "goalType": 1,
+  "targetScore": 0,
+  "collectTargets": [
+    {
+      "color": 4,
+      "count": 25
+    }
+  ],
+  "mask": []
+}

@@ -1,0 +1,7 @@
+agent,policy,levels,episodes,wins,win_rate,ci_low,ci_high,levels_winning_every_episode,levels_winning_no_episode
+random,random,60,1200,294,0.245,0.169167,0.330833,1,25
+greedy,greedy,60,1200,774,0.645,0.5425,0.745833,20,10
+lookahead,lookahead,60,1200,900,0.75,0.659167,0.840833,36,5
+preview,preview,60,1200,379,0.315833,0.228333,0.408333,4,23
+simulatedswap,simulatedswap,60,1200,779,0.649167,0.551667,0.745833,18,10
+ppo,checkpoint-00300000,60,1200,786,0.655,0.554167,0.753333,21,11

@@ -1,0 +1,13 @@
+{
+  "id": "thesis-easy",
+  "displayName": "Thesis 2023 \u00b7 Easy",
+  "designerLabel": 0,
+  "width": 10,
+  "height": 10,
+  "colorCount": 4,
+  "moveLimit": 10,
+  "goalType": 0,
+  "targetScore": 10000,
+  "collectTargets": [],
+  "mask": []
+}

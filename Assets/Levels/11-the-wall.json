@@ -1,0 +1,22 @@
+{
+  "id": "the-wall",
+  "displayName": "The Wall",
+  "designerLabel": 2,
+  "width": 10,
+  "height": 8,
+  "colorCount": 6,
+  "moveLimit": 18,
+  "goalType": 0,
+  "targetScore": 16000,
+  "collectTargets": [],
+  "mask": [
+    ".....#....",
+    ".....#....",
+    ".....#....",
+    ".....#....",
+    ".....#....",
+    ".....#....",
+    "..........",
+    ".........."
+  ]
+}

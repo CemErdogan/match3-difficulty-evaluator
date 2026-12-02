@@ -1,0 +1,23 @@
+{
+  "id": "hourglass",
+  "displayName": "Hourglass",
+  "designerLabel": 2,
+  "width": 9,
+  "height": 9,
+  "colorCount": 6,
+  "moveLimit": 15,
+  "goalType": 0,
+  "targetScore": 14000,
+  "collectTargets": [],
+  "mask": [
+    ".........",
+    ".........",
+    ".........",
+    "##.....##",
+    "###...###",
+    "##.....##",
+    ".........",
+    ".........",
+    "........."
+  ]
+}
